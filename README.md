@@ -39,7 +39,13 @@
 - 👉 [Instagram](https://www.instagram.com/sudo_xploit?igsh=MWN0YWc3N2JyenhoNw==)
 
 ---
+## 💻 Installation And Setup Tutorial On Youtube
+  
+- 👉 Termux setup  [watch termux tutorial](https://youtu.be/HiNOkxBLFLw)
+- 👉 Linux setup  [watch kali linux tutorial](https://youtu.be/rvhYpZOvjG0)
+- 👉 Windows setup  [watch windows tutorial](https://youtu.be/ieIzBVuEKkQ)
 
+---
 ## 📌 What is Pegasus?
 
 **Pegasus** is a powerful Python-based Android Device Management and Security Audit tool built on top of **ADB (Android Debug Bridge)**. It provides an interactive, color-coded terminal menu to remotely manage, monitor, analyze, and audit Android devices — entirely from your PC, with no third-party app required on the phone.
